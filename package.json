@@ -1,0 +1,13 @@
+{
+  "name": "storage-cleaner",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Scans a Google Drive folder, flags files that can go, and moves approved files to the Drive trash.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/test_rules.js && node test/test_scan.js && node test/test_local.js && node test/test_ui_logic.js && node test/test_server.js && node test/test_server_noconfirm.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
