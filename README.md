@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Storage Cleaner (version 4.0)
 
 Log in, connect your Google Drive, and clean up in two places: your **cloud** storage (Google Drive) and your **computer** (a folder you choose). Everything is moved, never deleted, until you say so.
@@ -51,3 +52,6 @@ Log in, connect your Google Drive, and clean up in two places: your **cloud** st
 - While the Google app is in Testing, Google allows 100 test users and expires Drive access after 7 days. The app notices and asks people to reconnect.
 - Sessions are kept in memory on one server. Restarting signs everyone out, but saved data stays. Run only one copy.
 - Run `npm test`, then work through QA_CHECKLIST.md before each demo or deploy.
+=======
+# Storage-Cleaner
+>>>>>>> ecfad30dabc5703cf8ffd6b1c99ffdcd7d1708a5
